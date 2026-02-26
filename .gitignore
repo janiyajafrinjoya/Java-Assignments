@@ -1,0 +1,4 @@
+﻿*.class
+.vscode/
+# Ignore IntelliJ/project files
+*.iml
